@@ -1,0 +1,2 @@
+# LineClick
+Auto
